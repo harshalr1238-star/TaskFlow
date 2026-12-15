@@ -43,6 +43,7 @@ TaskFlow/
 │   │   └── style.css
 │   ├── .env.example
 │   ├── index.html
+│   ├── package-lock.json
 │   └── package.json
 │
 ├── .gitignore
@@ -69,14 +70,14 @@ cd TaskFlow
 
 ### 2. Configure the Backend
 
-Open a terminal in the project directory and run:
+Navigate to the backend directory:
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file in the backend folder by copying `.env.example`.
+Create a `.env` file inside the backend folder by copying `.env.example`.
 
 Configure the environment variables:
 
@@ -87,7 +88,7 @@ MONGO_URI=mongodb://127.0.0.1:27017/taskflow
 
 Make sure MongoDB is running before starting the backend.
 
-Start the backend server:
+Start the backend development server:
 
 ```bash
 npm run dev
@@ -99,7 +100,9 @@ The backend API will run at:
 
 ### 3. Configure the Frontend
 
-Open a second terminal in the project directory:
+Open a second terminal in the project directory.
+
+Navigate to the frontend directory:
 
 ```bash
 cd frontend
@@ -120,13 +123,13 @@ Open the local URL displayed by Vite, usually:
 
 The backend provides the following REST API endpoints.
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/health` | Check API status |
-| GET | `/api/tasks` | Retrieve all tasks |
-| POST | `/api/tasks` | Create a new task |
-| PUT | `/api/tasks/:id` | Update task details or completion status |
-| DELETE | `/api/tasks/:id` | Delete a task |
+| Method | Endpoint         | Description                              |
+| ------ | ---------------- | ---------------------------------------- |
+| GET    | `/api/health`    | Check API status                         |
+| GET    | `/api/tasks`     | Retrieve all tasks                       |
+| POST   | `/api/tasks`     | Create a new task                        |
+| PUT    | `/api/tasks/:id` | Update task details or completion status |
+| DELETE | `/api/tasks/:id` | Delete a task                            |
 
 ## Validation and Error Handling
 
@@ -168,7 +171,7 @@ TaskFlow follows a client-server architecture.
 
 ## Repository
 
-GitHub: https://github.com/harshalr1238-star/TaskFlow
+GitHub: [https://github.com/harshalr1238-star/TaskFlow](https://github.com/harshalr1238-star/TaskFlow)
 
 ---
 

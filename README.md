@@ -68,4 +68,4 @@ React frontend sends HTTP requests to the Express REST API. Express validates re
 ## Known limitations
 - No user authentication or multi-user permissions.
 - No due dates, notifications or collaboration features.
-- This is a demonstration MVP, not a production deployment.
+- This is a demonstration MVP, not a production-ready application.

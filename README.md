@@ -1,6 +1,6 @@
 # TaskFlow – Task Management System
 
-TaskFlow is a simple full-stack task management application that allows users to create, view, update, complete, search, filter, and delete tasks. It provides a clean interface for managing daily tasks with data stored in MongoDB.
+TaskFlow is a simple full-stack task management application that allows users to create, view, update, complete, search, filter, and delete tasks. It provides a clean interface for managing daily tasks, with data stored persistently in MongoDB.
 
 ## Features
 
@@ -70,7 +70,7 @@ cd TaskFlow
 
 ### 2. Configure the Backend
 
-Navigate to the backend directory:
+Open a terminal and navigate to the backend directory:
 
 ```bash
 cd backend
@@ -107,11 +107,6 @@ Navigate to the frontend directory:
 ```bash
 cd frontend
 npm install
-```
-
-Start the frontend development server:
-
-```bash
 npm run dev
 ```
 
@@ -123,13 +118,13 @@ Open the local URL displayed by Vite, usually:
 
 The backend provides the following REST API endpoints.
 
-| Method | Endpoint         | Description                              |
-| ------ | ---------------- | ---------------------------------------- |
-| GET    | `/api/health`    | Check API status                         |
-| GET    | `/api/tasks`     | Retrieve all tasks                       |
-| POST   | `/api/tasks`     | Create a new task                        |
-| PUT    | `/api/tasks/:id` | Update task details or completion status |
-| DELETE | `/api/tasks/:id` | Delete a task                            |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/health` | Check API status |
+| GET | `/api/tasks` | Retrieve all tasks |
+| POST | `/api/tasks` | Create a new task |
+| PUT | `/api/tasks/:id` | Update task details or completion status |
+| DELETE | `/api/tasks/:id` | Delete a task |
 
 ## Validation and Error Handling
 
@@ -162,6 +157,24 @@ TaskFlow follows a client-server architecture.
 5. MongoDB stores task documents persistently.
 6. The API returns responses to the frontend for display.
 
+## Demo Video
+
+Watch the TaskFlow application demonstration:
+
+**[View TaskFlow Demo Video]**
+
+The demonstration covers the application's main features, including:
+
+- Creating and managing tasks.
+- Editing and deleting tasks.
+- Marking tasks as completed.
+- Searching and filtering tasks.
+- MongoDB data persistence.
+
+## Code0 AI Development Experience
+
+The `CODE0-ACTIVITY-LOG.md` file documents the development activities involving Code0, how the assistance was used, and how the implementation was independently verified.
+
 ## Known Limitations
 
 - No user authentication or multi-user permissions.
@@ -171,7 +184,7 @@ TaskFlow follows a client-server architecture.
 
 ## Repository
 
-GitHub: [https://github.com/harshalr1238-star/TaskFlow](https://github.com/harshalr1238-star/TaskFlow)
+GitHub: https://github.com/harshalr1238-star/TaskFlow
 
 ---
 
